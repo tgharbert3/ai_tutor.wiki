@@ -11,6 +11,7 @@ Backend:
 * ChromaDB
 * Google Gemini
 * Redis
+* PostgreSQL
 
 Deployment/DevOps:
 * Docker
