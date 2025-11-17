@@ -15,9 +15,10 @@ Backend:
 * Google Gemini
 * Redis
 * PostgreSQL
+* LlamaIndex
 
 Deployment/DevOps:
 * Docker
 * AWS
-* AWS Gateway
+* AWS API Gateway
 
