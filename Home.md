@@ -1,5 +1,6 @@
 ### Data Flow Diagram
-![Data Flow Diagram](https://app.diagrams.net/?src=about#G1r2SGHHhdTAG95VfLEenIvK1XhMFEtUvD#%7B%22pageId%22%3A%22l9WlipXMO1y4tGDEr1O3%22%7D)
+
+<img width="1507" height="928" alt="ai_tutor drawio" src="https://github.com/user-attachments/assets/4bcd64f9-2b56-4b66-b6a3-2e728e84ae2e" />
 
 
 ### Implementation Technologies
